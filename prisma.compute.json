@@ -1,0 +1,12 @@
+{
+  "app": {
+    "name": "aula2",
+    "framework": "bun",
+    "entry": "src/server.ts",
+    "httpPort": 3000,
+    "build": {
+      "command": null,
+      "outputDirectory": "."
+    }
+  }
+}
